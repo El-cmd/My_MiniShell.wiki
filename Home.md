@@ -16,6 +16,8 @@
 
 - cat '"'" = crash
 
+- ls ||
+
 - changer variable globale (enlever struct)
 
 - ctrl+C dans le here_doc = fermeture du shell
