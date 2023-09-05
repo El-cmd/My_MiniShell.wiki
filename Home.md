@@ -41,3 +41,5 @@
 - echo -n'oui' et echo -noui = probleme
 
 - echo $'USER' n'affiche   pas   le   '$'
+
+"  wewegerre  rergr" = leaks
