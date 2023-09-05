@@ -16,7 +16,7 @@
 
 - cat '"'" = crash
 
-- ls ||
+- ls || ne devrait pas marcher
 
 - changer variable globale (enlever struct)
 
