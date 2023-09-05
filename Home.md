@@ -49,3 +49,5 @@
 - "  wewegerre  rergr" = leaks
 
 - "" = error
+
+- 'echo ' ne devrait pas fonctionner
