@@ -40,4 +40,4 @@
 
 - echo -n'oui' et echo -noui = probleme
 
-- echo ($'USER') affiche pas le $
+- echo $'USER' n'affiche   pas   le   '$'
