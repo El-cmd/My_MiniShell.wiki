@@ -16,6 +16,8 @@
 
 - cat '"'" = crash
 
+- pwd dans un dossier cree = leaks
+
 - 'echo ' ne devrait pas fonctionner
 
 - 'echo' ou "echo" ne mette plusles espaces apres "   oui" par exemple
