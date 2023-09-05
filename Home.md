@@ -28,7 +28,7 @@
 
 - ctrl+C dans le here_doc = fermeture du shell
 
-- export oui=non + export oui=oui + env = leaks
+- export oui=non + export oui=oui + env = leaks (corrige)
 
 - export 'oui=        non' = segfault ou bugs
 
