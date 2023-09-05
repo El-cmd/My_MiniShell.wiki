@@ -16,6 +16,8 @@
 
 - cat '"'" = crash
 
+- 'echo' ou "echo" ne mette plusles espaces apres "   oui" par exemple
+
 - ls || ne devrait pas marcher
 
 - changer variable globale (enlever struct)
