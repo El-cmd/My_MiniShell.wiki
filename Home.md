@@ -16,7 +16,7 @@
 
 - cat '"'" = crash
 
-- pwd dans un dossier cree = leaks
+- pwd dans un dossier cree = leaks (corrige)
 
 - 'echo ' ne devrait pas fonctionner
 
