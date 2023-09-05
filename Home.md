@@ -14,7 +14,7 @@
 
 - rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard
 
-- cat '"'" = crash
+- cat '"'" = crash (corrige)
 
 - pwd dans un dossier cree = leaks (corrige)
 
@@ -52,8 +52,8 @@
 
 - "  wewegerre  rergr" = leaks (corrige)
 
-- "" = error
+- "" = error 
 
-- oui | non = invalid read of size
+- oui | non = invalid read of size (corrige)
 
 - exit avec arguments = leaks (corrige)
