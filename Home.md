@@ -52,6 +52,4 @@
 
 - "" = error
 
-- 'echo ' ne devrait pas fonctionner
-
 - oui | non = invalid read of size
