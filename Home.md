@@ -57,3 +57,5 @@
 - oui | non = invalid read of size (corrige)
 
 - exit avec arguments = leaks (corrige)
+
+- faire en sorte que ctrl+c ait le bon retour signal en sortie
