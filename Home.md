@@ -50,7 +50,7 @@
 
 - echo $'USER' n'affiche   pas   le   '$'
 
-- "  wewegerre  rergr" = leaks
+- "  wewegerre  rergr" = leaks (corrige)
 
 - "" = error
 
