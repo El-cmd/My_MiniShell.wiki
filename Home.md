@@ -4,6 +4,8 @@
 
 - echo      \n hola cense afficher n hola
 
+- ""''echo hola""'''' que""'' tal""'' = leaks
+
 - Faire un appel a isatty (si isatty = 1, exit)
 
 - Export oui=$USER affiche export
