@@ -1,4 +1,4 @@
-# LISTE DES PROBLEMES
+# Problemes Généraux
 
 - Ctrl+\ pas geré avec sigabort
 
