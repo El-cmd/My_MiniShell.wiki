@@ -2,9 +2,6 @@
 
 - Ctrl+\ pas geré avec sigabort
 
-- ""''echo hola""'''' que""'' tal""''  ou echo "$""" = leaks
-
-- $> echo -nnnnn puis exit = leaks
 
 - Faire un appel a isatty (si isatty = 1, exit)
 
@@ -14,13 +11,10 @@
 
 - '$>' oui ou '$\' etc n'est pas cense marcher
 
-- echo $? | echo $? | echo $? = leaks
 
 - "$HOMEdskjhfkdshfsd" censé afficher command not found
 
 - echo '$?$' sans les quote est censé renvoyer 0$
-
-- export sans rien puis exit = leaks ☑️
 
 - <<$USER = segfault
 
@@ -32,13 +26,7 @@
 
 - rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard
 
-- cat '"'" = crash ☑️
-
-- pwd dans un dossier cree = leaks ☑️
-
-- 'echo ' = leaks ☑️
-
-- ls | | ls + ctrl+d = leaks
+- cat '"'" = segfault ☑️
 
 - 'echo' ou "echo" n'affiche pas les arguments ☑️
 
@@ -46,11 +34,8 @@
 
 - changer variable globale (enlever struct)
 
-- ls | | oui = invalid read of size ☑️
-
 - ctrl+C dans le here_doc = fermeture du shell
 
-- export oui=non + export oui=oui + env = leaks ☑️
 
 - separer la gestion de export et env, dans export on peut mettre genre hey et dans env on peut mettre que oui=non par exemple
 
@@ -72,8 +57,6 @@
 
 - export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi
 
-- '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
-
 - "ls" | "ls" = quote non geres (deuxieme arguments pas trim) ☑️
 
 - "ls | ls"  = quote non geres (arguments considere separements) ☑️
@@ -81,17 +64,5 @@
 - les " " disparaisse dans export 
 
 - on ne peut pas export si ya pas de =
-
-- << oui + delimiter = leaks ☑️
-
-- << oui + ctrl+D = leaks ☑️
-
-- "  wewegerre  rergr" = leaks ☑️
-
-- "" et ' ' = bugs ☑️
-
-- oui | non = invalid read of size ☑️
-
-- exit avec arguments = leaks ☑️
 
 - faire en sorte que ctrl+c ait le bon retour signal en sortie
