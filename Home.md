@@ -70,6 +70,8 @@
 
 - export "" ou export > devrait mettre un message d'erreur et ne rien mettre dans export
 
+- export 9oui ne devrait pas marcher 
+
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
 - "ls" | "ls" = quote non geres (deuxieme arguments pas trim) ☑️
