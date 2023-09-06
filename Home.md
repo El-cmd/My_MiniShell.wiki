@@ -20,13 +20,15 @@
 
 - 'echo ' = leaks ☑️
 
+- ls | | ls + ctrl+d = leaks
+
 - 'echo' ou "echo" n'affiche pas les arguments ☑️
 
 - ls || ne devrait pas marcher ☑️
 
 - changer variable globale (enlever struct)
 
-- ls | | oui = invalid read of size
+- ls | | oui = invalid read of size ☑️
 
 - ctrl+C dans le here_doc = fermeture du shell
 
@@ -50,7 +52,7 @@
 
 - << oui + ctrl+D = leaks ☑️
 
-- echo " efwofef non $" = rien ne s'affiche
+- echo " efwofef non $" = rien ne s'affiche 
 
 - echo '   ouoi $' = leaks ☑️
 
@@ -62,7 +64,7 @@
 
 - "" et ' ' = bugs ☑️
 
-- oui | non = invalid read of size 
+- oui | non = invalid read of size ☑️
 
 - exit avec arguments = leaks ☑️
 
