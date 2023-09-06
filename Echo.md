@@ -12,14 +12,11 @@
 
 - echo $''HOME doit afficher HOME
 
-- echo $DONTEXIST Hola = leaks
-
 - echo $DONTEXIST Hola = devrait afficher hola
 
 - echo '$?$' sans les quote est censé renvoyer 0$
 
 - echo " efwofef non $" = rien ne s'affiche 
-
 
 - echo -noui = manque un saut de ligne
 
