@@ -32,7 +32,7 @@
 
 - export sans rien puis exit = leaks ☑️
 
-- echo """" = leaks
+- echo """" = invalid write
 
 - oui | non = invalid read of size ☑️
 
