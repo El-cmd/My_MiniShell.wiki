@@ -20,7 +20,7 @@
 
 - ls | | ls + ctrl+d = leaks
 
-- $> echo -nnnnn puis exit = leaks
+- $> oui puis exit = leaks
 
 - exit avec arguments = leaks ☑️
 
