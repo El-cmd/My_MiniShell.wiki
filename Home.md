@@ -68,7 +68,7 @@
 
 - export oui= '   non'(espaces pas geres) 
 
-- export "" ou export > devrait mettre un message d'erreur et ne rien mettre dans export
+- export "" ou  > ou / ou \ ou - ou % ou $0 devrait mettre un message d'erreur et ne rien mettre dans export
 
 - export 9oui ne devrait pas marcher
 
