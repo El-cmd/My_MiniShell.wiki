@@ -40,6 +40,8 @@
 
 - export += pas gere
 
+- tentative d'acces a un dossier supprimer = segfault
+
 - verifier que OLDPWD exite apres un rm -rf pour pas segfault quand on fais pwd ou un cd dans un dossier supprime ☑️
 
 - rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard
