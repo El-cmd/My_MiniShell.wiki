@@ -10,7 +10,7 @@
 
 - export += pas gere
 
-- verifier que OLDPWD exite apres un rm -rf pour pas segfault quand on fais pwd ou un cd dans un dossier supprime
+- verifier que OLDPWD exite apres un rm -rf pour pas segfault quand on fais pwd ou un cd dans un dossier supprime ☑️
 
 - rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard
 
@@ -18,11 +18,11 @@
 
 - pwd dans un dossier cree = leaks ☑️
 
-- 'echo ' ne devrait pas fonctionner
+- 'echo ' = leaks
 
 - 'echo' ou "echo" ne mette plusles espaces apres "   oui" par exemple
 
-- ls || ne devrait pas marcher
+- ls || ne devrait pas marcher ☑️
 
 - changer variable globale (enlever struct)
 
@@ -36,23 +36,23 @@
 
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks
 
-- "ls" | "ls" = quote non geres (deuxieme arguments pas trim)
+- "ls" | "ls" = quote non geres (deuxieme arguments pas trim) ☑️
 
-- "ls | ls"  = quote non geres (arguments considere separements)
+- "ls | ls"  = quote non geres (arguments considere separements) ☑️
 
 - << oui + delimiter = leaks ☑️
 
 - << oui + ctrl+D = leaks ☑️
 
-- echo " efwofef non $" = le $ ☑️
+- echo " efwofef non $" = rien ne s'affiche
 
 - echo -n'oui' et echo -noui = probleme
 
 - echo $'USER' n'affiche   pas   le   '$'
 
-- "  wewegerre  rergr" = leaks ☑️
+- "  wewegerre  rergr" = leaks 
 
-- "" = error ☑️
+- "" = bugs
 
 - oui | non = invalid read of size 
 
