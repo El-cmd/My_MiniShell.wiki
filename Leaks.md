@@ -22,7 +22,7 @@
 
 - ls | | ls + ctrl+d = leaks
 
-- $> oui puis exit = leaks
+- $> oui puis exit = leaks ☑️
 
 - exit avec arguments = leaks ☑️
 
