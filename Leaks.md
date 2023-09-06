@@ -24,8 +24,6 @@
 
 - exit avec arguments = leaks ☑️
 
-- echo $? | echo $? | echo $? = leaks
-
 - pwd dans un dossier cree = leaks ☑️
 
 - ls | | oui = invalid read of size ☑️
