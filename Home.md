@@ -40,11 +40,11 @@
 
 - "ls | ls"  = quote non geres (arguments considere separements)
 
-- << oui + delimiter = leaks
+- << oui + delimiter = leaks (corrige)
 
-- << oui + ctrl+D = leaks
+- << oui + ctrl+D = leaks (corrige)
 
-- echo " efwofef non $" = error
+- echo " efwofef non $" = le $ (corrige)
 
 - echo -n'oui' et echo -noui = probleme
 
@@ -52,7 +52,7 @@
 
 - "  wewegerre  rergr" = leaks (corrige)
 
-- "" = error 
+- "" = error (corrige)
 
 - oui | non = invalid read of size (corrige)
 
