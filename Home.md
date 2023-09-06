@@ -4,7 +4,7 @@
 
 - faire un appel a isatty (si isatty = 1, exit)
 
-- export $USER n'affiche pas USER dans env
+- export oui=$USER affiche export
 
 - <<$USER = segfault
 
@@ -20,11 +20,13 @@
 
 - 'echo ' = leaks
 
-- 'echo' ou "echo" ne mette plusles espaces apres "   oui" par exemple
+- 'echo' ou "echo" n'affiche pas les arguments
 
 - ls || ne devrait pas marcher ☑️
 
 - changer variable globale (enlever struct)
+
+- ls | | oui = invalid read of size
 
 - ctrl+C dans le here_doc = fermeture du shell
 
@@ -40,11 +42,17 @@
 
 - "ls | ls"  = quote non geres (arguments considere separements) ☑️
 
+- les " " disparaisse dans export 
+
+- on ne peut pas export si ya pas de =
+
 - << oui + delimiter = leaks ☑️
 
 - << oui + ctrl+D = leaks ☑️
 
 - echo " efwofef non $" = rien ne s'affiche
+
+- echo '   ouoi $' = leaks
 
 - echo -n'oui' et echo -noui = probleme
 
@@ -52,7 +60,7 @@
 
 - "  wewegerre  rergr" = leaks 
 
-- "" = bugs
+- "" et ' ' = bugs
 
 - oui | non = invalid read of size 
 
