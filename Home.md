@@ -14,6 +14,8 @@
 
 - echo $"HOME" doit afficher HOME
 
+- echo $''HOME doit afficher HOME
+
 - Faire un appel a isatty (si isatty = 1, exit)
 
 - Export oui=$USER affiche export
