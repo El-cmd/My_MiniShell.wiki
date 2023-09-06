@@ -32,7 +32,7 @@
 
 - export sans rien puis exit = leaks ☑️
 
-- ""''echo hola""'''' que""'' tal""''  ou echo "$""" = leaks
+- echo """" = leaks
 
 - oui | non = invalid read of size ☑️
 
