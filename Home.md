@@ -10,13 +10,7 @@
 
 - "$HOMEdskjhfkdshfsd" censé afficher command not found
 
-- <<$USER = segfault
-
-- tentative d'acces a un dossier supprimer = segfault
-
 - rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard
-
-- cat '"'" = segfault ☑️
 
 - ls || ne devrait pas marcher ☑️
 
