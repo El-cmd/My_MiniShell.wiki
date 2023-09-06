@@ -82,6 +82,8 @@
 
 - export hola=$HOME cense affiche le HOME
 
+- export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi
+
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
 - "ls" | "ls" = quote non geres (deuxieme arguments pas trim) ☑️
