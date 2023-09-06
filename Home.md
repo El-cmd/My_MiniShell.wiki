@@ -12,7 +12,9 @@
 
 - Export oui=$USER affiche export
 
-- '$>' oui ou '$\' etc n'est pas cense marcher 
+- '$>' oui ou '$\' etc n'est pas cense marcher
+
+- echo $? | echo $? | echo $? = leaks
 
 - echo '$?$' sans les quote est censé renvoyer 0$
 
