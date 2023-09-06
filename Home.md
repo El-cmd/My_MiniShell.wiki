@@ -52,9 +52,9 @@
 
 - "  wewegerre  rergr" = leaks ☑️
 
-- "" = error (corrige)
+- "" = error ☑️
 
-- oui | non = invalid read of size (corrige)
+- oui | non = invalid read of size 
 
 - exit avec arguments = leaks ☑️
 
