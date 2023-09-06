@@ -80,6 +80,8 @@
 
 - export HOLA= bonjour censé afficher HOLA= dans env
 
+- export hola=$HOME cense affiche le HOME
+
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
 - "ls" | "ls" = quote non geres (deuxieme arguments pas trim) ☑️
