@@ -2,8 +2,7 @@
 
 - <<$USER = segfault
 
-- export 'oui=        non' = segfault ou bugs
-
+- export 'oui=        non' = segfault  ☑️
 - tentative d'acces a un dossier supprimer = segfault
 
 - cat '"'" = segfault ☑️
