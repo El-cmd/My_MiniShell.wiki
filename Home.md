@@ -2,6 +2,8 @@
 
 - Ctrl+\ pas geré avec sigabort
 
+- echo      \n hola cense afficher n hola
+
 - Faire un appel a isatty (si isatty = 1, exit)
 
 - Export oui=$USER affiche export
