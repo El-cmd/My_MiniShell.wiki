@@ -1,1 +1,17 @@
 # Fix Echo
+
+- |echo ne devrait pas marcher
+
+- echo " oui $USER" ne doit pas supprimer oui
+
+- echo '$':'$'=' | cat -e = leaks
+
+- echo '$':'$'='| cat -e devrais afficher '$:$=$'
+
+- echo $"HOME" doit afficher HOME
+
+- echo $''HOME doit afficher HOME
+
+- echo $DONTEXIST Hola = leaks
+
+- echo $DONTEXIST Hola = devrait afficher hola
