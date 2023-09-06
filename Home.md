@@ -66,7 +66,9 @@
 
 - export 'oui=        non' = segfault ou bugs
 
-- export oui= '   non'(espaces pas geres)
+- export oui= '   non'(espaces pas geres) 
+
+- export "" ou export > devrait mettre un message d'erreur et ne rien mettre dans export
 
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
