@@ -2,6 +2,8 @@
 
 - echo '   ouoi $' = leaks ☑️
 
+- "$ewgrytruru" puis exit = leaks
+
 - echo $DONTEXIST Hola = leaks
 
 - ctrl+c et ctrl+\ = still reachable
