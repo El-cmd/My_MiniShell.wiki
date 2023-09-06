@@ -6,6 +6,8 @@
 
 - $> echo -nnnnn puis exit = leaks
 
+- |echo ne devrait pas marcher 
+
 - echo $:$= | cat -e = leaks
 
 - echo $:$= | cat -e devrais afficher '$:$=$'
