@@ -21,3 +21,7 @@
 - echo -noui = manque un saut de ligne
 
 - echo $'USER' n'affiche   pas   le   '$'
+
+- echo '$?$' sans les quote est censé renvoyer 0$
+
+- 'echo' ou "echo" n'affiche pas les arguments ☑️
