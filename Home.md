@@ -8,6 +8,10 @@
 
 - $> echo -nnnnn puis exit = leaks
 
+- echo $:$= | cat -e = leaks
+
+- echo $:$= | cat -e devrais afficher '$:$=$'
+
 - Faire un appel a isatty (si isatty = 1, exit)
 
 - Export oui=$USER affiche export
