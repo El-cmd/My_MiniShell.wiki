@@ -1,10 +1,10 @@
 # LISTE DES PROBLEMES
 
-- Ctrl+\ pas gere avec sigabort
+- Ctrl+\ pas geré avec sigabort
 
-- faire un appel a isatty (si isatty = 1, exit)
+- Faire un appel a isatty (si isatty = 1, exit)
 
-- export oui=$USER affiche export
+- Export oui=$USER affiche export
 
 - <<$USER = segfault
 
