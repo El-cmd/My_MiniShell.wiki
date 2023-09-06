@@ -2,6 +2,8 @@
 
 - Ctrl+\ pas geré avec sigabort
 
+- "ls | "ls = leaks
+
 - Faire un appel a isatty (si isatty = 1, exit)
 
 - Export oui=$USER affiche export
