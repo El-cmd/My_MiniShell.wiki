@@ -2,6 +2,8 @@
 
 - ls | | ls + ctrl+d = leaks
 
+- $DONTEXIST Hola = leaks
+
 - echo $DONTEXIST Hola = leaks
 
 - ctrl+c et ctrl+\ = still reachable
