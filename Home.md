@@ -70,7 +70,9 @@
 
 - export "" ou export > devrait mettre un message d'erreur et ne rien mettre dans export
 
-- export 9oui ne devrait pas marcher 
+- export 9oui ne devrait pas marcher
+
+- export HOL@=bonjour devrait afficher un message d'erreur
 
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
