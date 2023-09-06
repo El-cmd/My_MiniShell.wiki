@@ -78,6 +78,8 @@
 
 - export HOLA =bonjour indiquer un message d'erreur
 
+- export HOLA= bonjour censé afficher HOLA= dans env
+
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
 - "ls" | "ls" = quote non geres (deuxieme arguments pas trim) ☑️
