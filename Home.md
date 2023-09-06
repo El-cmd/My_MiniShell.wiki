@@ -28,6 +28,8 @@
 
 - echo $? | echo $? | echo $? = leaks
 
+- "$HOMEdskjhfkdshfsd" censé afficher command not found
+
 - echo '$?$' sans les quote est censé renvoyer 0$
 
 - export sans rien puis exit = leaks ☑️
