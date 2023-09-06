@@ -17,3 +17,11 @@
 - echo $DONTEXIST Hola = devrait afficher hola
 
 - echo '$?$' sans les quote est censé renvoyer 0$
+
+- echo " efwofef non $" = rien ne s'affiche 
+
+- echo '   ouoi $' = leaks ☑️
+
+- echo -noui = manque un saut de ligne
+
+- echo $'USER' n'affiche   pas   le   '$'
