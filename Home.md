@@ -14,9 +14,9 @@
 
 - rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard
 
-- cat '"'" = crash (corrige)
+- cat '"'" = crash ☑️
 
-- pwd dans un dossier cree = leaks (corrige)
+- pwd dans un dossier cree = leaks ☑️
 
 - 'echo ' ne devrait pas fonctionner
 
@@ -28,7 +28,7 @@
 
 - ctrl+C dans le here_doc = fermeture du shell
 
-- export oui=non + export oui=oui + env = leaks (corrige)
+- export oui=non + export oui=oui + env = leaks ☑️
 
 - export 'oui=        non' = segfault ou bugs
 
@@ -40,22 +40,22 @@
 
 - "ls | ls"  = quote non geres (arguments considere separements)
 
-- << oui + delimiter = leaks (corrige)
+- << oui + delimiter = leaks ☑️
 
-- << oui + ctrl+D = leaks (corrige)
+- << oui + ctrl+D = leaks ☑️
 
-- echo " efwofef non $" = le $ (corrige)
+- echo " efwofef non $" = le $ ☑️
 
 - echo -n'oui' et echo -noui = probleme
 
 - echo $'USER' n'affiche   pas   le   '$'
 
-- "  wewegerre  rergr" = leaks (corrige)
+- "  wewegerre  rergr" = leaks ☑️
 
 - "" = error (corrige)
 
 - oui | non = invalid read of size (corrige)
 
-- exit avec arguments = leaks (corrige)
+- exit avec arguments = leaks ☑️
 
 - faire en sorte que ctrl+c ait le bon retour signal en sortie
