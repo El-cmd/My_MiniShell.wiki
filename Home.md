@@ -12,9 +12,9 @@
 
 - Export oui=$USER affiche export
 
-- $> oui ou $\ etc n'est pas cense marcher 
+- '$>' oui ou '$\' etc n'est pas cense marcher 
 
-- echo '$?$' est censé renvoyer 0$
+- echo '$?$' sasn les quote est censé renvoyer 0$
 
 - export sans rien puis exit = leaks ☑️
 
