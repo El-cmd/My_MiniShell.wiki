@@ -6,7 +6,7 @@
 
 - Export oui=$USER affiche export
 
-- export sans rien puis exit = leaks
+- export sans rien puis exit = leaks ☑️
 
 - <<$USER = segfault
 
