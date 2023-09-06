@@ -1,12 +1,14 @@
 # Fix Leaks
 
-- echo '   ouoi $' = leaks ☑️
+- ls | | ls + ctrl+d = leaks
 
 - "$ewgrytruru" puis exit = leaks
 
 - echo $DONTEXIST Hola = leaks
 
 - ctrl+c et ctrl+\ = still reachable
+
+- echo '   ouoi $' = leaks ☑️
 
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
@@ -21,8 +23,6 @@
 - "" et ' ' = leaks ☑️
 
 - 'echo ' = leaks ☑️
-
-- ls | | ls + ctrl+d = leaks
 
 - $> oui puis exit = leaks ☑️
 
