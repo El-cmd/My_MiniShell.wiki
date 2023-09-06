@@ -6,9 +6,13 @@
 
 - ""''echo hola""'''' que""'' tal""'' = leaks
 
+- $> echo -nnnnn puis exit = leaks
+
 - Faire un appel a isatty (si isatty = 1, exit)
 
 - Export oui=$USER affiche export
+
+- $> oui ou $\ etc n'est pas cense marcher 
 
 - export sans rien puis exit = leaks ☑️
 
