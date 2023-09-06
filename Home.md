@@ -76,6 +76,8 @@
 
 - export HOL@=bonjour devrait afficher un message d'erreur
 
+- export HOLA =bonjour indiquer un message d'erreur
+
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
 - "ls" | "ls" = quote non geres (deuxieme arguments pas trim) ☑️
