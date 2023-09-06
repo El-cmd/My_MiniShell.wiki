@@ -6,7 +6,13 @@
 
 - gere + et - dans exit
 
-- '$>' oui ou '$\' etc n'est pas cense marcher
+- Ctrl+\ pas geré avec sigabort
+
+- faire en sorte que ctrl+c ait le bon retour signal en sortie
+
+- "$HOMEdskjhfkdshfsd" censé afficher command not found
+
+- '$>' oui ou '$\' etc n'est pas cense marcher ☑️
 
 - "$HOMEdskjhfkdshfsd" censé afficher command not found
 
