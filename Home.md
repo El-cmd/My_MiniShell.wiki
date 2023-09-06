@@ -62,6 +62,8 @@
 
 - export oui=non + export oui=oui + env = leaks ☑️
 
+- separer la gestion de export et env, dans export on peut mettre genre hey et dans env on peut mettre que oui=non par exemple
+
 - export 'oui=        non' = segfault ou bugs
 
 - export oui= '   non'(espaces pas geres)
