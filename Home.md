@@ -16,6 +16,10 @@
 
 - echo $''HOME doit afficher HOME
 
+- echo $DONTEXIST Hola = leaks
+
+- echo $DONTEXIST Hola = devrait afficher hola
+
 - Faire un appel a isatty (si isatty = 1, exit)
 
 - Export oui=$USER affiche export
