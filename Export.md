@@ -4,8 +4,6 @@
 
 - export += pas gere
 
-- export 'oui=        non' = segfault ou bugs
-
 - export oui= '   non'(espaces pas geres) 
 
 - export "" ou  > ou / ou \ ou - ou % ou $0 devrait mettre un message d'erreur et ne rien mettre dans export
