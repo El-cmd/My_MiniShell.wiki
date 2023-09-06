@@ -2,7 +2,7 @@
 
 - Ctrl+\ pas geré avec sigabort
 
-- ""''echo hola""'''' que""'' tal""'' = leaks
+- ""''echo hola""'''' que""'' tal""''  ou echo "$""" = leaks
 
 - $> echo -nnnnn puis exit = leaks
 
