@@ -26,6 +26,8 @@
 
 - Export oui=$USER affiche export
 
+- gere + et - dans exit
+
 - '$>' oui ou '$\' etc n'est pas cense marcher
 
 - echo $? | echo $? | echo $? = leaks
