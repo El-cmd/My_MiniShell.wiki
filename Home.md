@@ -8,9 +8,9 @@
 
 - |echo ne devrait pas marcher 
 
-- echo '$:$'= | cat -e = leaks
+- echo '$':'$'=' | cat -e = leaks
 
-- echo '$:$'= | cat -e devrais afficher '$:$=$'
+- echo '$':'$'='| cat -e devrais afficher '$:$=$'
 
 - echo $"HOME" doit afficher HOME
 
