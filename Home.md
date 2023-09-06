@@ -11,7 +11,6 @@
 
 - "$HOMEdskjhfkdshfsd" censé afficher command not found
 
-- echo '$?$' sans les quote est censé renvoyer 0$
 
 - <<$USER = segfault
 
@@ -23,7 +22,7 @@
 
 - cat '"'" = segfault ☑️
 
-- 'echo' ou "echo" n'affiche pas les arguments ☑️
+
 
 - ls || ne devrait pas marcher ☑️
 
