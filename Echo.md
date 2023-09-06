@@ -20,7 +20,6 @@
 
 - echo " efwofef non $" = rien ne s'affiche 
 
-- echo '   ouoi $' = leaks ☑️
 
 - echo -noui = manque un saut de ligne
 
