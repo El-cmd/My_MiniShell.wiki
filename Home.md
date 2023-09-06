@@ -14,7 +14,7 @@
 
 - $> oui ou $\ etc n'est pas cense marcher 
 
-- echo '$?$' est censé renvoyer 0$
+- echo '$'?'$' est censé renvoyer 0$
 
 - export sans rien puis exit = leaks ☑️
 
