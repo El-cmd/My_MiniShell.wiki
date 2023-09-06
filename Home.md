@@ -12,6 +12,8 @@
 
 - echo $:$= | cat -e devrais afficher '$:$=$'
 
+- echo $"HOME" doit afficher HOME
+
 - Faire un appel a isatty (si isatty = 1, exit)
 
 - Export oui=$USER affiche export
