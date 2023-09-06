@@ -2,8 +2,6 @@
 
 - Ctrl+\ pas geré avec sigabort
 
-- echo      \n hola cense afficher n hola
-
 - ""''echo hola""'''' que""'' tal""'' = leaks
 
 - $> echo -nnnnn puis exit = leaks
