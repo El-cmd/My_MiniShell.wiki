@@ -4,6 +4,8 @@
 
 - echo $DONTEXIST Hola = leaks
 
+- ctrl+c et ctrl+\ = still reachable
+
 - '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
 - << oui + delimiter = leaks ☑️
