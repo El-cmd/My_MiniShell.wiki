@@ -18,9 +18,9 @@
 
 - pwd dans un dossier cree = leaks ☑️
 
-- 'echo ' = leaks
+- 'echo ' = leaks ☑️
 
-- 'echo' ou "echo" n'affiche pas les arguments
+- 'echo' ou "echo" n'affiche pas les arguments ☑️
 
 - ls || ne devrait pas marcher ☑️
 
@@ -52,15 +52,15 @@
 
 - echo " efwofef non $" = rien ne s'affiche
 
-- echo '   ouoi $' = leaks
+- echo '   ouoi $' = leaks ☑️
 
-- echo -n'oui' et echo -noui = probleme
+- echo -noui = manque un saut de ligne
 
 - echo $'USER' n'affiche   pas   le   '$'
 
-- "  wewegerre  rergr" = leaks 
+- "  wewegerre  rergr" = leaks ☑️
 
-- "" et ' ' = bugs
+- "" et ' ' = bugs ☑️
 
 - oui | non = invalid read of size 
 
