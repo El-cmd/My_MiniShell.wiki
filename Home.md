@@ -38,7 +38,7 @@
 
 - export oui= '   non'(espaces pas geres)
 
-- '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks
+- '$'?'+'$'?' ou echo '$'?'+'$'?' = leaks ☑️
 
 - "ls" | "ls" = quote non geres (deuxieme arguments pas trim) ☑️
 
