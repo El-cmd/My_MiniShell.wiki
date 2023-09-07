@@ -6,8 +6,6 @@
 
 - export oui='   non'(espaces pas geres) ☑️
 
-- export > et export $oui ne devrait afficher export 
-
 - export > devrait afficher un message d'erreur
 
 - export 9oui ne devrait pas marcher ☑️
