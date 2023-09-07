@@ -1,12 +1,12 @@
 # Fix Export
 
-- export oui=$USER affiche export
+- export oui=$USER affiche export ☑️
 
 - export += pas gere
 
 - export oui='   non'(espaces pas geres) ☑️
 
-- export > et export $oui ne devrait pas afficher export
+- export > et export $oui ne devrait afficher export 
 
 - export > devrait afficher un message d'erreur
 
