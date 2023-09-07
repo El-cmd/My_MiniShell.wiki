@@ -4,7 +4,7 @@
 
 - $DONTEXIST Hola = leaks ☑️
 
-- echo '$':'$'=' | cat -e = leaks 
+- echo '$':'$'=' | cat -e = leaks ☑️
 
 - echo $DONTEXIST Hola = leaks ☑️
 
