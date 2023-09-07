@@ -20,7 +20,7 @@
 
 - export hola=$HOME cense affiche le HOME
 
-- export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi
+- export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi si on appel $HOLA
 
 - les " " disparaisse dans export ☑️
 
