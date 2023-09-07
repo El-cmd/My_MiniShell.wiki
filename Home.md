@@ -1,1 +1,3 @@
-Welcome to the My_MiniShell wiki!
+# Liste Bugs
+
+- Les bugs sont répartis dans les différentes pages
