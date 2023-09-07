@@ -4,6 +4,8 @@
 
 - Ctrl+\ pas geré avec sigabort ☑️
 
+- "$HOMEdskjhfkdshfsd" censé afficher command not found
+
 - changer variable globale (enlever struct)
 
 - faire en sorte que ctrl+c ait le bon retour signal en sortie
