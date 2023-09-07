@@ -16,7 +16,7 @@
 
 - echo " efwofef non $" = rien ne s'affiche 
 
-- echo -noui = manque un saut de ligne
+- echo -noui = manque un saut de ligne ☑️
 
 - echo $'USER' n'affiche   pas   le   '$' ☑️
 
