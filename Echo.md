@@ -18,7 +18,7 @@
 
 - echo -noui = manque un saut de ligne ☑️
 
-- echo $'USER' n'affiche   pas   le   '$' ☑️
+- echo $'USER' affiche le   '$' 
 
 - echo $"USER" devrait afficher USER
 
