@@ -6,7 +6,7 @@
 
 - export oui= '   non'(espaces pas geres) 
 
-- export "" ou  > ou / ou \ ou - ou % ou $0 devrait mettre un message d'erreur et ne rien mettre dans export
+- export > devrait mettre un message d'erreur
 
 - export += pas gere
 
