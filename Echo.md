@@ -8,22 +8,20 @@
 
 - echo $"HOME" doit afficher HOME
 
-- echo $''HOME doit afficher HOME
+- echo $''HOME doit afficher HOME ☑️
 
 - echo $DONTEXIST Hola = devrait afficher hola
 
 - echo '$?$' sans les quote est censé renvoyer 0$
 
-- echo " efwofef non $" = rien ne s'affiche 
+- echo " efwofef non $" = rien ne s'affiche ☑️
 
 - echo -noui = manque un saut de ligne ☑️
 
-- echo $'USER' affiche le   '$' 
+- echo $'USER' affiche le   '$' ☑️
 
 - echo $"USER" devrait afficher USER
 
 - echo $HOLA doit prendre tout ce qu'il y a dans hola meme si il y a un espace entre
-
-- echo '$?$' sans les quote est censé renvoyer 0$
 
 - 'echo' ou "echo" n'affiche pas les arguments ☑️
