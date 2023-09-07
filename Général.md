@@ -1,6 +1,6 @@
 # Problemes Généraux
 
-- Faire un appel a isatty (si isatty = 1, exit)
+- Faire un appel a isatty (si isatty = 1, exit) ☑️
 
 - '$>' oui ou '$\' etc n'est pas cense marcher ☑️
 
