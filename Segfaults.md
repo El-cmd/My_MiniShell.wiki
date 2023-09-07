@@ -1,6 +1,6 @@
 # Fix Segfaults
 
-- <<$USER = segfault
+- <<$USER = segfault ☑️
 
 - export 'oui=        non' = segfault  ☑️
 
