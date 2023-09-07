@@ -6,7 +6,9 @@
 
 - export oui= '   non'(espaces pas geres) 
 
-- export > et export $oui devrait mettre un message d'erreur
+- export > et export $oui ne devrait pas afficher export
+
+- export > devrait afficher un message d'erreur
 
 - export += pas gere
 
