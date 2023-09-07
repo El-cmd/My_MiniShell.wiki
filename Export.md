@@ -4,13 +4,11 @@
 
 - export += pas gere
 
-- export oui= '   non'(espaces pas geres) 
+- export oui='   non'(espaces pas geres) ☑️
 
 - export > et export $oui ne devrait pas afficher export
 
 - export > devrait afficher un message d'erreur
-
-- export += pas gere
 
 - export 9oui ne devrait pas marcher ☑️
 
