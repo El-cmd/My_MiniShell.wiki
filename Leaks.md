@@ -1,6 +1,6 @@
 # Fix Leaks
 
-- ls | | ls + ctrl+d = leaks
+- ls | | ls + ctrl+d = leaks ☑️
 
 - $DONTEXIST Hola = leaks
 
