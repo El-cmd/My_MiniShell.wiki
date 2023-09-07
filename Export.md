@@ -10,9 +10,9 @@
 
 - export += pas gere
 
-- export 9oui ne devrait pas marcher
+- export 9oui ne devrait pas marcher ☑️
 
-- export HOL@=bonjour devrait afficher un message d'erreur
+- export HOL@=bonjour devrait afficher un message d'erreur ☑️
 
 - export HOLA =bonjour indiquer un message d'erreur
 
