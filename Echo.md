@@ -24,6 +24,8 @@
 
 - echo $"USER" devrait afficher USER
 
+- echo $HOLA doit prendre tout ce qu'il y a dans hola meme si il y a un espace entre
+
 - echo '$?$' sans les quote est censé renvoyer 0$
 
 - 'echo' ou "echo" n'affiche pas les arguments ☑️
