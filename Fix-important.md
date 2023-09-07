@@ -2,7 +2,7 @@
 
 - gere + et - dans exit ☑️
 
-- Ctrl+\ pas geré avec sigabort
+- Ctrl+\ pas geré avec sigabort ☑️
 
 - changer variable globale (enlever struct)
 
