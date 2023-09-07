@@ -2,7 +2,7 @@
 
 - |echo ne devrait pas marcher ☑️
 
-- echo " oui $USER" ne doit pas supprimer oui
+- echo " oui $USER" ne doit pas supprimer oui ☑️
 
 - echo '$':'$'='| cat -e devrais afficher '$:$=$'
 
