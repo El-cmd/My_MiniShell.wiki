@@ -6,7 +6,7 @@
 
 - echo $DONTEXIST Hola = leaks
 
-- ctrl+c et ctrl+\ = still reachable
+- ctrl+c et ctrl+\ = still reachable ☑️
 
 - echo '   ouoi $' = leaks ☑️
 
