@@ -16,10 +16,12 @@
 
 - export HOLA =bonjour indiquer un message d'erreur ☑️
 
-- export HOLA= bonjour censé afficher HOLA= dans env
+- export HOLA= bonjour censé afficher HOLA= dans env ☑️
 
 - export hola=$HOME cense affiche le HOME
 
 - export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi
 
 - les " " disparaisse dans export ☑️
+
+- on est cense gere les export sans egal genre export oui mais vu que export est un copier de env on peut pas 
