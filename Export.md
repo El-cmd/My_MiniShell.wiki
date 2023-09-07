@@ -24,6 +24,4 @@
 
 - export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi
 
-- separer la gestion de export et env, dans export on peut mettre genre hey et dans env on peut mettre que oui=non par exemple
-
 - les " " disparaisse dans export 
