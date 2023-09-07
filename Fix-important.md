@@ -1,6 +1,6 @@
 # Fix Important
 
-- gere + et - dans exit
+- gere + et - dans exit ☑️
 
 - Ctrl+\ pas geré avec sigabort
 
