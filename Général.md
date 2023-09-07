@@ -4,7 +4,7 @@
 
 - '$>' oui ou '$\' etc n'est pas cense marcher ☑️
 
-- rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard
+- rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard ☑️
 
 - ls || ne devrait pas marcher ☑️
 
