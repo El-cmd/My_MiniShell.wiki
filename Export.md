@@ -24,4 +24,4 @@
 
 - export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi
 
-- les " " disparaisse dans export 
+- les " " disparaisse dans export ☑️
