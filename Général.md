@@ -4,6 +4,8 @@
 
 - $$ devrait afficher un message d'erreur
 
+- """" ou '''' devrait afficher un message d'erreur
+
 - '$>' oui ou '$\' etc n'est pas cense marcher ☑️
 
 - rl_outstream = stderr pour que le prompt ne s'affiche pas sur la sortie standard ☑️
