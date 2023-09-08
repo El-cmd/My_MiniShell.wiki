@@ -1,14 +1,13 @@
 # Fix Export
 
-- export oui=$USER affiche export ☑️
 
 - export += pas gere
 
+
+- export oui=$USER affiche export ☑️
 - export oui=$USER ne marche que si la variable est cree
 
 - export oui='   non'(espaces pas geres) ☑️
-
-- export > devrait afficher un message d'erreur
 
 - export 9oui ne devrait pas marcher ☑️
 
