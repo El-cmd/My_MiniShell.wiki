@@ -1,5 +1,7 @@
 # Fix Leaks
 
+- echo 'ww'e'we'f'wef' = invalid read
+
 - ls | | ls + ctrl+d = leaks ☑️
 
 - $DONTEXIST Hola = leaks ☑️
