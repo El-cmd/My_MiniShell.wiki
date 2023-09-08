@@ -1,12 +1,12 @@
 # Problemes Généraux
 
-- Faire un appel a isatty (si isatty = 1, exit) ☑️
-
 - $$ devrait afficher un message d'erreur
 
 - """" ou '''' devrait afficher un message d'erreur
 
 - $oui ne devrait rien afficher
+
+- Faire un appel a isatty (si isatty = 1, exit) ☑️
 
 - '$>' oui ou '$\' etc n'est pas cense marcher ☑️
 
