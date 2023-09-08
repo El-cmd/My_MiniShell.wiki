@@ -9,7 +9,6 @@
 - export > ou ls > devrait afficher un message d'erreur
 
 - "$HOMEdskjhfkdshfsd" si il y a un caractere apres une variable d'env qui 
-
 existe, elle est quand meme remplacee
 
 - changer variable globale (enlever struct)
