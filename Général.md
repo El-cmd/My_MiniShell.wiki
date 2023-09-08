@@ -13,6 +13,8 @@ existe, elle est quand meme remplacee
 
 - changer variable globale (enlever struct)
 
+- des "" ou '' dans les redirection fait planter le terminal
+
 - faire en sorte que ctrl+c ait le bon retour signal en sortie
 
 - ctrl+C dans le here_doc = ne devrait pas fermler le shell
