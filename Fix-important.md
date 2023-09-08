@@ -6,6 +6,8 @@
 
 - "$HOMEdskjhfkdshfsd" censé afficher command not found
 
+- export > ou ls > devrait afficher un message d'erreur
+
 - changer variable globale (enlever struct)
 
 - faire en sorte que ctrl+c ait le bon retour signal en sortie
