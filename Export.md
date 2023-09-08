@@ -4,6 +4,8 @@
 
 - export += pas gere
 
+- export oui=$USER ne marche que si la variable est cree
+
 - export oui='   non'(espaces pas geres) ☑️
 
 - export > devrait afficher un message d'erreur
