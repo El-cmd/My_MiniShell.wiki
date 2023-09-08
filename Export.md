@@ -1,11 +1,14 @@
 # Fix Export
 
+- export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi si on appel $HOLA
 
 - export += pas gere
 
+- export hola=$HOME cense affiche le HOME
+
+- export oui=$USER ne marche que si la variable est cree
 
 - export oui=$USER affiche export ☑️
-- export oui=$USER ne marche que si la variable est cree
 
 - export oui='   non'(espaces pas geres) ☑️
 
@@ -17,10 +20,4 @@
 
 - export HOLA= bonjour censé afficher HOLA= dans env ☑️
 
-- export hola=$HOME cense affiche le HOME
-
-- export HOLA=bonjour=casse-toi doit etre egal a bonjour=casse-toi si on appel $HOLA
-
 - les " " disparaisse dans export ☑️
-
-- on est cense gere les export sans egal genre export oui mais vu que export est un copier de env on peut pas 
